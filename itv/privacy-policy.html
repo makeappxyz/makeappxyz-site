@@ -34,13 +34,24 @@
       <header>
         <p class="brand"><a href="/itv/privacy-policy.html">iTV</a></p>
         <h1>Privacy policy</h1>
-        <p class="scope">For iTV on iPhone, iPad and Apple Watch.</p>
-        <p class="updated">Last updated: <time datetime="2026-10-18">October 18, 2026</time></p>
+        <p class="scope">For iTV on iPhone, iPad, Apple Watch and Android.</p>
+        <p class="updated">Last updated: <time datetime="2026-11-13">November 13, 2026</time></p>
       </header>
 
       <section>
         <h2>Summary</h2>
-        <p>iTV plays the TV playlists that you add and does not require an iTV account. It shows no advertisements and does not use advertising tracking. iTV stores your library on your device, with optional iCloud Sync and library export. Apple and RevenueCat process purchase-related data to provide, restore and manage iTV Plus, including purchase and subscription analytics.</p>
+        <p>iTV plays the TV playlists that you add and does not require an iTV account. It shows no advertisements and does not use advertising tracking. iTV stores your library on your device. On Apple devices, optional iCloud Sync and library export are available. Apple and RevenueCat process purchase-related data for the Apple versions to provide, restore and manage iTV Plus, including purchase and subscription analytics.</p>
+      </section>
+
+      <section id="android">
+        <h2>Android closed test</h2>
+        <p>This section applies to the Android app app.breezelabs.itv in Google Play closed testing. The iCloud, Apple payment, SharePlay and Apple Watch details below describe the Apple versions.</p>
+        <p>On Android, your library, programme guide, viewing history and settings are stored on your device. The app connects directly to the playlist, guide and media servers you choose. These services receive your IP address, requests and any credentials needed to sign in. Jellyfin, Emby, Plex, Xtream and Google accounts are external accounts; iTV does not create an iTV account for you.</p>
+        <p>Optional Google Drive sync sends a library JSON file to the private application-data folder of your own Google Drive account. The file includes source configuration, provider usernames, favorites, custom names and recent-play records. Source URLs, guide URLs, manual-channel URLs and headers may contain credentials or tokens. Separately stored provider passwords are excluded. Google processes this data under your Google account and its policies. Turning sync off or using Delete All Data attempts to remove the Drive copy; network or authorization errors can prevent remote deletion. Exported files and device backups must be removed separately.</p>
+        <p>The Android app uses Google's Cast SDK. Google receives generic discovery and session events, device and app information and performance diagnostics for SDK analytics and improvement. Some telemetry is automatic. The app does not offer a control to opt out of Cast telemetry or delete Google's Cast logs. See <a href="https://developers.google.com/cast/docs/android_sender/data_disclosure">Google's Cast data disclosure</a>.</p>
+        <p>Optional subtitle translation uses Google ML Kit. Subtitle text is processed on the device, and language models may be downloaded. ML Kit collects technical app and device information, installation identifiers, feature events, language configuration and performance or error diagnostics for diagnostics and usage analytics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>. The app does not use this information for advertising.</p>
+        <p>Google SDK telemetry and Google Drive requests use encrypted connections. User-supplied media services can use HTTP, so not every connection made by the app is encrypted. Choose trusted HTTPS sources where available.</p>
+        <p>Plus is included without payment in the current closed-test build. That build does not configure RevenueCat, make a purchase or create a permanent purchase entitlement. A future paid build will require an updated disclosure before distribution. Local library deletion does not delete logs retained by Google or accounts held by external providers. For privacy questions or requests about information you send directly to us, contact <a href="mailto:itv.feedback@gmail.com">itv.feedback@gmail.com</a>.</p>
       </section>
 
       <section>
